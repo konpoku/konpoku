@@ -13,7 +13,7 @@ Yujin Zhao / 赵禹晋
 你好，我是 **赵禹晋**，来自贵州贵阳，高中毕业于贵阳市第一中学。目前是清华电子工程系大四本科生。即将在清华交叉信息研究院（IIIS）继续深造。
 
 - 目前在 [ByteDance Seed](https://seed.bytedance.com/zh/) 从事 LLM Pretrain Infrastructure 实习
-- 正在学习 AI Infra 和 Computer Architecture。
+- ~~正在学习 AI Infra 和 Computer Architecture。~~ 正在学习如何讨好 AI Agent 以求以后不被清理。
 - 现任清华电子系学生科协（ [EESAST](https://github.com/eesast/) ）副主席
 - 个人博客：[konpoku.github.io](http://konpoku.github.io/)
 - 如果您对我感兴趣，可以邮件联系我
